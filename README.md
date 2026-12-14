@@ -35,7 +35,16 @@ OCR/
 │
 ├── app.py
 ├── README.md
-└── requirements.txt
+├── requirements.txt
+├── .gitignore
+│
+└── screenshot/
+    ├── Original_image_ss.png
+    ├── GrayScale_image_ss.png
+    ├── Binary_image_ss.png
+    ├── text_extracted_ss.png
+    ├── Confidence_score_ss.png
+    └── Detected_words_ss.png
 ```
 
 ## Installation and Setup
@@ -43,13 +52,13 @@ OCR/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/biyajomon11/YOUR-REPOSITORY-NAME.git
+git clone https://github.com/biyajomon11/text--extractor--OCR.git
 ```
 
 ### 2. Navigate to the project folder
 
 ```bash
-cd OCR
+cd text--extractor--OCR
 ```
 
 ### 3. Create a virtual environment
@@ -69,7 +78,7 @@ Windows PowerShell:
 ### 5. Install dependencies
 
 ```bash
-pip install streamlit opencv-python pytesseract numpy pandas pillow
+pip install -r requirements.txt
 ```
 
 ### 6. Install Tesseract OCR
@@ -98,6 +107,34 @@ streamlit run app.py
 - Image preprocessing techniques.
 - Extracting text and word-level confidence scores.
 - Building an interactive application using Streamlit.
+
+## Application Screenshots
+
+### Original Image
+
+![Original Image](screenshot/Original_image_ss.png)
+
+### Image Preprocessing
+
+**Grayscale Image**
+
+![Grayscale Image](screenshot/GrayScale_image_ss.png)
+
+**Binary Image**
+
+![Binary Image](screenshot/Binary_image_ss.png)
+
+### Extracted Text
+
+![Extracted Text](screenshot/text_extracted_ss.png)
+
+### Confidence Scores
+
+![Confidence Scores](screenshot/Confidence_score_ss.png)
+
+### Bounding Box Detection
+
+![Detected Words](screenshot/Detected_words_ss.png)
 
 ## Future Improvements
 
