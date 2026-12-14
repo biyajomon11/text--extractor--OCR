@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated files
+extracted_text.txt
+words_found.jpg
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Editor settings
+.vscode/
+
+hand1.jpeg
+hand2.jpeg
+hand3.jpeg
+hand4.png
+introduction.py
+introduction1.py
+introduction2.py
+introduction3.py
+introduction4.py
